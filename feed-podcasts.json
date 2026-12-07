@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-06T15:44:46.806Z",
+  "generatedAt": "2026-12-07T19:47:40.491Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
-  },
-  "errors": [
-    "Podcast: Transcript error for \"Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
-  ]
+  }
 }

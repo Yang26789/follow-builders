@@ -1,8 +1,12 @@
 {
-  "generatedAt": "2026-12-07T19:47:40.491Z",
+  "generatedAt": "2026-12-08T18:39:33.001Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
-  }
+  },
+  "errors": [
+    "Podcast: Transcript error for \"⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
+    "Podcast: Transcript error for \"🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
+  ]
 }

@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-09T21:12:39.977Z",
+  "generatedAt": "2026-12-10T22:57:14.959Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
-    "Podcast: Transcript error for \"Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
+    "Podcast: Transcript error for \"Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
+    "Podcast: Transcript error for \"How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
   ]
 }

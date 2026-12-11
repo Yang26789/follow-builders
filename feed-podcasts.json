@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T22:57:14.959Z",
+  "generatedAt": "2026-12-11T23:39:15.314Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
-    "Podcast: Transcript error for \"Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
-    "Podcast: Transcript error for \"How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
+    "Podcast: Transcript error for \"Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
+    "Podcast: Transcript error for \"How OpenAI Decides What to Ship\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
   ]
 }

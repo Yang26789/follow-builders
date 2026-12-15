@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-13T21:48:50.324Z",
+  "generatedAt": "2026-12-15T01:59:03.028Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
-    "Podcast: Transcript error for \"Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
+    "Podcast: Transcript error for \"Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
+    "Podcast: Transcript error for \"⚡ Silicon Valley Is Reward Hacking — Jessy Huang\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
   ]
 }

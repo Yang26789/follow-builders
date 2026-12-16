@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-16T02:25:22.025Z",
+  "generatedAt": "2026-12-16T17:20:23.815Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
-  },
-  "errors": [
-    "Podcast: Transcript error for \"How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
-  ]
+  }
 }

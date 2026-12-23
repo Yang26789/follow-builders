@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-22T14:13:18.245Z",
+  "generatedAt": "2026-12-23T13:56:55.519Z",
   "lookbackHours": 336,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
-    "Podcast: Transcript error for \"A Conversation with Jensen Huang: Rebuilding Trust Through Action\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}",
-    "Podcast: Transcript error for \"How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
+    "Podcast: Transcript error for \"Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model\": HTTP 401: {\"status\":\"error\",\"message\":\"Invalid API key\"}"
   ]
 }
